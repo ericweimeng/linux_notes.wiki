@@ -106,3 +106,42 @@ Command that prints out commands saved in .bash_history with each command number
 
 `!<history number>` 
 Re-runs command from .bash_history.
+
+`/etc/bashrc`
+
+System-wide functions and aliases
+
+`/etc/profile`
+
+System-wide environment and startup programs, used during a login shell
+
+`/etc/profile.d/`
+
+location of extra environment setup scripts
+
+**The following files are in the home directory of the user(note that not all distributions will use all of these files)**
+
+`.bash_profile`
+
+Used to set user specific shell environment preferences
+
+`.bash_logout`
+
+Ran when the user logs out of a login shell. not a terminal, does not exist on every system
+
+`.bashrc`
+
+Non-login file that stores user specific functions and aliases.
+
+[Login & Non-login shell](https://unix.stackexchange.com/questions/38175/difference-between-login-shell-and-non-login-shell)
+
+**The Bash Configuration File Order - Login Shell**
+ During a login shell, these configuration script files are called in this order:
+* /etc/profile
+* Then the order branches out, the first file that is found is used, all of the others are ignored even if they exist:
+    * ~/.bash_profile
+    * ~/.bash_login
+    * ~/.profile
+    Next, .bashrc is called, followed bu /etc/bashrc
+
+`/etc/profile => ~/.bash_profile => ~/.bashrc => /etc/bashrc`
