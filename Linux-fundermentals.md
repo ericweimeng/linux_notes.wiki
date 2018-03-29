@@ -79,7 +79,7 @@ Interactively display top running process on a system.
 
 `uname`
 
-Display the name if the system kernel.
+Display the name in the system kernel.
 -r display the kernel release number.
 -v display the kernel build version.
 -m display the machine type
@@ -93,3 +93,16 @@ return to last directory
 `cd ~ / cd`
 
 Change to the home directory of the current logged in user
+
+.bash_history -> hidden file within the home directory that contains a log of commands entered at the Bash prompt.
+
+HISTFILESIZE -> environment variable that specifies how many lines of history to keep
+
+HISTCONTROL -> environment variable that modifies Bash's history behavior
+
+`history`
+
+Command that prints out commands saved in .bash_history with each command numbered
+
+`!<history number>` 
+Re-runs command from .bash_history.
