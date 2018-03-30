@@ -39,6 +39,22 @@ Print what follows the screen.
 
 Print the contents of the PATH environment variable to the screen.
 
+`echo $VARIABLE`
+
+Prints the value of  VARIABLE to the screen
+
+`set`
+
+Lists out all environment variables in alphabetical order
+
+`VARIABLENAME=value' 
+
+Format for declaring a new variable in Bash
+
+`export VARIABLE`
+
+Exports variable and its value to other shells
+
 `which`
 
 Display the full location of the application that was installed.
@@ -145,3 +161,18 @@ Non-login file that stores user specific functions and aliases.
     Next, .bashrc is called, followed bu /etc/bashrc
 
 `/etc/profile => ~/.bash_profile => ~/.bashrc => /etc/bashrc`
+
+**Globbing**
+
+* - Matches zero or more charactors
+? - Matches any single charactor
+[abc] - Matches any one of the characters in the list, case sensitive
+[^abc] - Matches any one characters except those in the list, case sensitive
+[0-9] - Matches any range of numbers
+
+**Quoting**
+
+"" - Double quotes, contains string and any variables or commands within them get evaluated or acted on
+'' - Single quotes, anything within these gets treated literally, disables any special character functionality
+\ - backslash, escape character, disables any special character functionality that immediately follows it
+Quotes around spaces or an escape character preceding a space will be treated literally
