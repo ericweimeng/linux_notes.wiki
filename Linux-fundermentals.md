@@ -164,15 +164,22 @@ Non-login file that stores user specific functions and aliases.
 
 **Globbing**
 
-* - Matches zero or more charactors
+\* - Matches zero or more charactors
+
 ? - Matches any single charactor
+
 [abc] - Matches any one of the characters in the list, case sensitive
+
 [^abc] - Matches any one characters except those in the list, case sensitive
+
 [0-9] - Matches any range of numbers
 
 **Quoting**
 
 "" - Double quotes, contains string and any variables or commands within them get evaluated or acted on
+
 '' - Single quotes, anything within these gets treated literally, disables any special character functionality
+
 \ - backslash, escape character, disables any special character functionality that immediately follows it
+
 Quotes around spaces or an escape character preceding a space will be treated literally
