@@ -183,3 +183,37 @@ Non-login file that stores user specific functions and aliases.
 \ - backslash, escape character, disables any special character functionality that immediately follows it
 
 Quotes around spaces or an escape character preceding a space will be treated literally
+
+`locate`
+
+Searches a local database of files and folders looking for items that match the search criteria
+like: locate cd
+
+`find`
+
+Searches the file system for files that matches the search criteria. Like: find /path/to/folder -name file
+When using the find command to search for part of a file name, use globbing within single quotes: find /path/to/folder -name '*file*'
+
+`whereis`
+
+Locates binary, source and/or manual pages for a command.
+
+`man`
+
+Manual pages command, invoked by entering: man <command>
+
+`whatis`
+
+Command that lists summaries and related man pages based on search term, invoke by entering: whatis <command>
+Some results can be obtained by: man -f <command>
+
+`apropos`
+
+Command that searches man page for appearances of keyword provided, invoked by entering: apropos <keyword>
+Same results can be obtained by: man -k <keyword>
+
+Arrow keys and vi key bindings can be used to navigate the man pages, Pressing the 'q' key will exit the man page.
+
+`info`
+
+information utility command, invoked by entering: info <command>
