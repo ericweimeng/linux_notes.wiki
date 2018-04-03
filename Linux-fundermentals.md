@@ -233,20 +233,34 @@ Files here are in plain text, and an be regular text files or html files that ca
 **Linux File System**
 
 /bin - contains executable program that regular users on system can run. This is where your 'cd', 'ls'... commands located
+
 /boot - contains files that necessary to get the computer booted up. The linux kernel itself also resides here.
+
 /dev - a place where all devices are referenced from. Including hard drive, keyboard, usb, sound cards...
+
 /etc - contains configuration files for most of the system services and system information
+
 /home - user's own folder. for example like you download something from internet, it will be store in this directory.
+
 /lib (32 bit) and /lib64 (64 bit) - for library files that contain code which has been shared by applications
 /mnt - connect any hard drive that connect to your system
+
 /opt - optional location for applications stored if they are not be located at bin directory
+
 /proc - contains information about a running linux system, the linux system output information that many applications use is in this directory.
+
 /root - home directory for root user.
+
 /sbin - location where system administrator tools and programs are located, typically, only root user has access to it.
+
 /srv - for server applications, such as web servers
+
 /sys - information about hardware on system
+
 /tmp - store information for temporary data
+
 /usr - own set of directory tree, that closely mirror the root directory, you can find more applications that stored here along with system documentation and other configuration files
+
 /var contains files like log files, printer files and local system email files
 
 `mkdir`
@@ -274,3 +288,48 @@ Move or rename a file or folder
 `rm`
 
 Remove a file or folder. -r recursively remove a folder and its contents.
+
+**Archive & Compression**
+
+`tar`
+
+-c Create a new archive
+
+-t List what inside an archive
+
+-z Pass the archive through gzip
+compression
+
+-j Pass the archive through bzip2 compression
+
+-f File name of the archive to create
+
+-x extract an archive
+
+-v verbose output
+
+`zip`
+
+Create a new compressed file
+
+-r Recursively create a new compressed file of directory and its contents
+
+`unzip`
+
+Extract a zip archive
+
+`gzip`
+
+Create a gzip archive
+
+`gunzip`
+
+Extract a gzip archive
+
+`bzip2`
+
+Create a bzip2 archive
+
+`bunzip2`
+
+Extract a bzip2 archive
