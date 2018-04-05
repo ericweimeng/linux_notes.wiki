@@ -334,6 +334,8 @@ Create a bzip2 archive
 
 Extract a bzip2 archive
 
+**Viewing text**
+
 `less`
 
 View a text file with the ability to scroll through the pages of the file
@@ -411,3 +413,5 @@ $ Search the end of a line
 [^abc] Search for other characters except for these
 
 * Match zero or more of the preceding characters or expression
+
+\b(string)\b Left and right word boundary
