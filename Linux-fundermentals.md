@@ -333,3 +333,81 @@ Create a bzip2 archive
 `bunzip2`
 
 Extract a bzip2 archive
+
+`less`
+
+View a text file with the ability to scroll through the pages of the file
+
+`head`
+
+View the first ten lines of a file
+
+-n <number> => View the first <number> lines of a file specified
+
+`tail`
+
+View the last ten lines of a file
+
+-n <number> = View the last <number> lines of a file specified
+
+-f => follow the text file as new data is written to it in real time
+
+**Analyzing Text** 
+
+`cut`
+
+Remove text from file and print specified fields to screen
+
+-d Specifies delimiter to use
+
+-f Specifies which field to print
+
+`sort`
+
+Sorts content of file alphabetically based on first character in file
+
+-n Sorts content of file numerically
+
+`wc`
+
+word count, prints number of lines, words and characters in file
+
+-l Print number of lines in file
+
+-w Print number of words in file
+
+`>`
+
+Redirects standard output to new location, if output goes to file replaces contents of file with output from stdout
+
+`>>`
+
+Redirects standard output to new location, appends stdout to file
+
+**Pipe and Regular Expressions**
+
+`grep`
+
+Show the lines in a file that match a given pattern
+
+-i Perform a case-insensitive search
+
+-v Return lines that do not contain the pattern
+
+-r Perform a recursive search
+
+`|` Pipe character, used to send output of one command as input to another command. e.g.: command1 | command2
+
+**Regular Expressions**
+
+^ Search the beginning of a line
+
+$ Search the end of a line
+
+. Stands for a single character
+
+[abc] Search for specified characters
+
+[^abc] Search for other characters except for these
+
+* Match zero or more of the preceding characters or expression
