@@ -37,3 +37,9 @@ find
 -mtime (modification time)；
 
 -atime (access time);
+
+**Linux Command Line**
+
+text editor -> type something -> type escape and u: undo changes
+
+:w!: save file without quitting the file 
