@@ -1,3 +1,9 @@
+### Archive, Compress, Unpack and Uncompress Files
+
+tar -cvf [output file name with .tar suffix] [target path to a dir]: this will also copy the meta data and permission to a .tar file 
+
+tar tvf [filename]: check what's in a .tar file
+
 ### Text Editing
 
 o: insert a line immediately under current line.
@@ -43,3 +49,4 @@ find
 text editor -> type something -> type escape and u: undo changes
 
 :w!: save file without quitting the file 
+
